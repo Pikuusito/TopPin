@@ -1,0 +1,15 @@
+#include <windows.h>
+#include "resource.h"
+
+IDI_TOPPIN ICON "TopPin.ico"
+
+IDD_SETTINGS DIALOGEX 0, 0, 215, 77
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Cambiar atajo de TopPin"
+FONT 9, "Segoe UI"
+BEGIN
+    LTEXT "Pulsa una combinación con Ctrl, Alt o Mayús.", -1, 8, 8, 199, 12
+    CONTROL "", IDC_HOTKEY, "msctls_hotkey32", WS_TABSTOP | WS_BORDER, 8, 24, 199, 14
+    DEFPUSHBUTTON "Guardar", IDOK, 101, 54, 50, 15
+    PUSHBUTTON "Cancelar", IDCANCEL, 157, 54, 50, 15
+END

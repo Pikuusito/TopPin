@@ -1,0 +1,3 @@
+#define IDI_TOPPIN 101
+#define IDD_SETTINGS 102
+#define IDC_HOTKEY 103
